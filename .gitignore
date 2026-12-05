@@ -1,0 +1,20 @@
+# Local runtime data and secrets
+.logs/
+backend/.env
+backend/scale.db
+backend/scale.db-wal
+backend/scale.db-shm
+backend/uploads/
+backend/.tts-cache/
+backend/app/static/images/topics/dynamic-*
+__pycache__/
+*.pyc
+.venv/
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# TypeScript incremental build info
+*.tsbuildinfo
